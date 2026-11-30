@@ -15,8 +15,8 @@
   --bg:#FBF5EA;
   --bg-soft:#F4EAD6;
   --card:#FFFDF8;
-  --ink:#3A2A18;
-  --muted:#7C6748;
+  --ink:#8a6d1f;
+  --muted:#8a6d1f;
   --gold:#A9822F;
   --gold-soft:#C9A24B;
   --line:#E3D2B0;
@@ -30,8 +30,8 @@
     --bg:#221709;
     --bg-soft:#2C1E0E;
     --card:#2E2010;
-    --ink:#F3E8D2;
-    --muted:#C9B28A;
+    --ink:#8a6d1f;
+    --muted:#8a6d1f;
     --gold:#D9B45F;
     --gold-soft:#C9A24B;
     --line:#4E3B1E;
@@ -50,6 +50,7 @@ body{
   background-position:center top;
   background-repeat:repeat;
   color:var(--ink);
+  text-shadow:0 2px 6px rgba(60,30,10,.9),0 0 14px rgba(60,30,10,.6);
   font-family:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size:16px;
   line-height:1.55;
@@ -85,7 +86,7 @@ header{
 .header-in{display:flex;align-items:center;gap:10px;padding:8px 0;min-height:56px;position:relative;z-index:1}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:44px;padding:2px 4px;border-radius:12px;background:none;border:none;text-align:start;color:var(--ink)}
 .brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:3px solid #fff;background:#fff;box-shadow:0 2px 10px rgba(90,64,20,.22),0 0 0 1px rgba(255,255,255,.85)}
-.brand .bname{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.22rem;line-height:1.05;letter-spacing:.02em;color:#b8860b;text-shadow:0 1px 3px rgba(255,255,255,.85),0 0 8px rgba(255,255,255,.55)}
+.brand .bname{font-family:"Cormorant Garamond",serif;font-weight:700;font-size:1.22rem;line-height:1.05;letter-spacing:.02em;color:#8a6d1f;text-shadow:0 2px 6px rgba(60,30,10,.9),0 0 14px rgba(60,30,10,.6)}
 [dir="rtl"] .brand .bname{font-family:"Amiri",serif}
 .brand .bsub{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
 [dir="rtl"] .brand .bsub{letter-spacing:.05em}
@@ -413,6 +414,11 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;display:inline-b
 .mini-btn.off{background:var(--bg-soft);color:var(--muted);border-color:var(--line)}
 .form-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px}
 .form-actions .btn{flex:1;min-width:130px}
+
+/* ---------- Dark-gold text (#8a6d1f) — filled gold buttons keep their cream text ---------- */
+.brand .bsub,.lang-btn,.hero .tagline,.btn-ghost,.dish .cat,.price-tag,
+.add-btn.in-cart,.step .num,.contact-rows b,footer a,.detail-cat,
+.order-item .oprice,.order-total .tv,.cart-bar .view{color:#8a6d1f}
 </style>
 </head>
 <body>
